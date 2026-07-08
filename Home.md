@@ -9,7 +9,7 @@ Welcome to the official wiki for the **Deadite Slayers**. This page serves as ou
 ## 📜 About Us
 **Deadite Slayers** is a dedicated community of survivors focused on growth, coordination, and dominance. We believe in "Strength through Unity." Whether we are fending off the zombie horde or crushing rival alliances in VS, we do it together.
 
-*   **Server:** [Insert Server Number]
+*   **Server:** 2168
 *   **Focus:** Competitive / Growth / Social
 *   **Motto:** "Join the Slay, or get out of the way!"
 
