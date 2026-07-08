@@ -1,0 +1,13 @@
+on:
+  push:
+    branches: [main]
+jobs:
+  publish-wiki:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: Andrew-Chen-Wang/github-wiki-action@v5.0.4
+        with:
+          token: ${{ secrets.DSLY_PUBLISH }}
+          repository: DeaditeSlayers/DSLY
+          path: . 
